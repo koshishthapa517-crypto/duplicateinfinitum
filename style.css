@@ -1,0 +1,127 @@
+/* General Reset & Base Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Georgia", "Times New Roman", serif; /* Classic serif font */
+  background-color: #fdf6e3; /* Soft cream paper-like background */
+  color: #4b3b2a; /* Warm brown text */
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #e6d8c3; /* Muted beige */
+  box-shadow: 0 2px 6px rgba(75, 59, 42, 0.3);
+  padding: 10px 20px;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.8rem;
+  font-family: "Palatino Linotype", "Book Antiqua", serif;
+  color: #4b3b2a;
+}
+
+.nav-link {
+  margin-left: 20px;
+  color: #4b3b2a;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #a97453; /* Warm muted accent */
+  transform: scale(1.05);
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #d4a373, #c68642); /* Vintage warm gradient */
+  color: #fffaf0;
+  padding: 80px 20px;
+  text-align: center;
+  font-family: "Georgia", serif;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 3px rgba(75, 59, 42, 0.7);
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 30px;
+}
+
+.btn-purple {
+  background-color: #a97453; /* Muted warm tone */
+  color: #fffaf0;
+  border: 2px solid #8b5e3c;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border-radius: 8px;
+  font-family: "Georgia", serif;
+  box-shadow: 1px 2px 4px rgba(75, 59, 42, 0.4);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-purple:hover {
+  background-color: #8b5e3c;
+  transform: translateY(-2px);
+}
+
+/* About Section */
+section.py-5 {
+  background-color: #f7f1e0; /* Soft vintage cream */
+  padding: 60px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(75, 59, 42, 0.1);
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #4b3b2a;
+}
+
+section p.lead {
+  font-size: 1.1rem;
+  color: #5c4b3a;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* Footer */
+footer {
+  background-color: #4b3b2a; /* Dark brown footer */
+  color: #fdf6e3;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+  font-family: "Georgia", serif;
+}
+
+footer a {
+  color: #a97453;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #d4a373;
+  text-decoration: underline;
+}
+
+/* Optional Vintage Touches */
+* {
+  transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
